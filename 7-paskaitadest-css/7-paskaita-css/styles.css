@@ -1,0 +1,62 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-image: url("https://i.pinimg.com/736x/2c/d0/bb/2cd0bbb799484f8b4f44c0434e79b926.jpg");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: right;
+}
+
+/* Teksto spalva */
+h1 {
+  color: navy;
+  text-align: center;
+  background-color: azure;
+}
+
+/* Fono spalva */
+.box {
+  border: 1px solid #ccc;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 8px;
+  background-color: white;
+  width: 500px;
+}
+
+.box div {
+  color: white;
+  padding: 24px;
+  border-radius: 8px;
+}
+
+.box .bg-red {
+  background-color: red;
+}
+
+.box .bg-green {
+  background-color: green;
+}
+
+.box .bg-yellow {
+  background-color: yellow;
+}
+
+.box .bg-gradient {
+  background: #3f5efb;
+  background: radial-gradient(
+    circle,
+    rgba(63, 94, 251, 1) 0%,
+    rgba(252, 70, 107, 1) 100%
+  );
+}
+
+.bg-image {
+  background-image: url("https://canto.com/cdn/2019/07/19194417/insert-image-html.jpg");
+  /* Paveikslelis isdidinamas arba sumazinamas taio, kad padengtu visa elemento fona (background) */
+  background-size: cover;
+  /* Centruoja fono paveiksleli */
+  background-position: center;
+  padding: 150px;
+  height: 200px;
+}

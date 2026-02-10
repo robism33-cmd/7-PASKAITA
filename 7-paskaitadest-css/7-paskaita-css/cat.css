@@ -1,0 +1,40 @@
+.container {
+  border: 1px solid black;
+  margin-top: 20px;
+}
+
+.box {
+  width: 250px;
+  height: 150px;
+  border: 2px solid #ccc;
+  margin: 10px;
+  background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/June_odd-eyed-cat.jpg/120px-June_odd-eyed-cat.jpg");
+}
+
+#repeat {
+  background-repeat: repeat;
+}
+
+#repeat-x {
+  background-repeat: repeat-x;
+}
+
+#repeat-y {
+  background-repeat: repeat-y;
+}
+
+#center {
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+#cover {
+  background-size: cover;
+  background-position: center;
+}
+
+#contain {
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+}

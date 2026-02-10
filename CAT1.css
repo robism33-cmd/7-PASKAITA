@@ -1,0 +1,74 @@
+table {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+td {
+  padding: 15px;
+}
+
+.cat_4 {
+  border: 1px solid;
+  background-color: darkgrey;
+  width: 63vh;
+  height: 38vh;
+  background-image: url(./CAT1.jpg);
+  background-repeat: repeat;
+  margin-bottom: 30px;
+}
+
+.cat_x {
+  border: 1px solid;
+  background-color: darkgrey;
+  width: 63vh;
+  height: 38vh;
+  background-image: url(./CAT1.jpg);
+  background-repeat: repeat-x;
+  margin-bottom: 30px;
+}
+
+.cat_y {
+  border: 1px solid;
+  background-color: darkgrey;
+  align-items: last baseline;
+  width: 63vh;
+  height: 38vh;
+  background-image: url(./CAT1.jpg);
+  background-repeat: repeat-y;
+  margin-bottom: 30px;
+}
+
+.cat_center {
+  border: 1px solid;
+  background-color: darkgrey;
+  width: 63vh;
+  height: 38vh;
+  background-image: url(./CAT1.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  margin-bottom: 30px;
+}
+
+.cat_full {
+  border: 1px solid;
+  background-color: darkgrey;
+  width: 63vh;
+  height: 38vh;
+  background-image: url(./CAT1.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  margin-bottom: 30px;
+  background-size: cover;
+}
+
+.cat_box {
+  border: 1px solid;
+  background-color: white;
+  width: 63vh;
+  height: 38vh;
+  background-image: url(./CAT1.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  margin-bottom: 30px;
+  background-size: contain;
+}
